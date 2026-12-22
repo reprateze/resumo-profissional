@@ -13,9 +13,9 @@ Analista de Qualidade Jr na TIVIT (COE de Testes), com cerca de 2 anos de experi
 | Modalidade | Remoto |
 | Período | Dezembro/2026 – Atual |
 
-Atuo na garantia da qualidade das aplicações desenvolvidas pelo time, elaborando e executando cenários e casos de teste. Executo testes funcionais, regressivos e exploratórios, registro e acompanho defeitos e valido as correções. Participo das cerimônias ágeis junto com desenvolvedores e demais integrantes da equipe.
+Elaboro e executo casos de teste funcionais, regressivos e exploratórios, e uso o Azure DevOps no dia a dia para organizar os testes e acompanhar o trabalho do time. Criei scripts para automatizar processos internos, como a geração de documentos a partir de transcrições de reuniões. Também desenvolvi skills com IA para apoiar as atividades de qualidade, entre elas uma que escreve casos de teste em BDD no padrão do time e os exporta para o Azure Test Plans. Antes de levar essas automações para o time, faço testes e comparações para validar os resultados.
 
-**Competências:** Testes funcionais · Testes de regressão · Testes exploratórios · Casos de teste · Gestão de defeitos · Scrum
+**Competências:** Casos de teste · Testes funcionais · Testes de regressão · Azure DevOps · Azure Test Plans · Gherkin/BDD · Automação de processos · IA aplicada a QA
 
 ### Analista de Qualidade de Software Júnior (QA) · Legal Control
 

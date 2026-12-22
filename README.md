@@ -51,6 +51,10 @@ Criei e executei testes funcionais a partir de requisitos e critérios de aceita
 | [Requisitos a partir de reuniões](projetos/requisitos-a-partir-de-reunioes.md) | Da transcrição ao documento de requisitos, com cada item ligado à fala de origem |
 | [Automação de UI e API](projetos/automacao-ui-e-api.md) | Playwright e Pytest em um e-commerce de demonstração |
 
+## Currículo
+
+[Baixar currículo em PDF](Renan_Prateze_Curriculo_QA.pdf)
+
 ## Certificados
 
 | Curso | Instituição | Carga horária | Conclusão | Certificado |

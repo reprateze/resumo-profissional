@@ -41,6 +41,14 @@ Criei e executei testes funcionais a partir de requisitos e critérios de aceita
 
 **Competências:** Testes funcionais · Playwright · Postman · SQL · Azure Pipelines
 
+## Certificados
+
+| Curso | Instituição | Carga horária | Conclusão | Certificado |
+|---|---|---|---|---|
+| Git e GitHub do básico ao avançado (c/ gist e GitHub Pages) | Udemy | 9,5 h | 10/12/2026 | [PDF](certificados/udemy-git-e-github.pdf) · [validar](https://ude.my/UC-13fc3e00-f7fe-4b42-a872-a8e54dc3777c) |
+| Playwright & Agentic AI: Building Autonomous Test Frameworks | Test Automation University (Applitools) | 1h45 | 10/09/2026 | [imagem](certificados/tau-playwright-agentic-ai.jpg) |
+| Introduction to Playwright | Test Automation University (Applitools) | 1h24 | 27/08/2026 | [imagem](certificados/tau-introduction-to-playwright.jpg) |
+
 ---
 
 [LinkedIn](https://www.linkedin.com/in/renan-prateze-ferreira-7b34a822a) · [GitHub](https://github.com/reprateze)

@@ -41,6 +41,16 @@ Criei e executei testes funcionais a partir de requisitos e critérios de aceita
 
 **Competências:** Testes funcionais · Playwright · Postman · SQL · Azure Pipelines
 
+## Projetos
+
+| Projeto | Resumo |
+|---|---|
+| [PR Reviewer AI (TCC)](projetos/pr-reviewer-ai.md) | Revisão de pull requests com IA, feita em grupo e avaliada contra defeitos conhecidos |
+| [Testes de performance com k6](projetos/testes-de-performance-k6.md) | Carga, estresse, pico e resistência em 137 endpoints |
+| [Testes E2E com agentes de IA](projetos/testes-e2e-com-agentes-de-ia.md) | Testes em paralelo, apoiados por uma base com o histórico de cada cliente |
+| [Requisitos a partir de reuniões](projetos/requisitos-a-partir-de-reunioes.md) | Da transcrição ao documento de requisitos, com cada item ligado à fala de origem |
+| [Automação de UI e API](projetos/automacao-ui-e-api.md) | Playwright e Pytest em um e-commerce de demonstração |
+
 ## Certificados
 
 | Curso | Instituição | Carga horária | Conclusão | Certificado |

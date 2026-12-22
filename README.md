@@ -2,4 +2,45 @@
 
 Analista de Qualidade Jr na TIVIT (COE de Testes), com cerca de 2 anos de experiência anterior em QA na Legal Control, onde passei de estagiário a Analista Júnior. Elaboro e executo casos de teste a partir de requisitos e critérios de aceitação (inclusive em Gherkin/BDD), faço testes funcionais, regressivos e exploratórios e acompanho bugs até a validação da correção. Tenho experiência com testes de API (Postman, Newman), SQL para validação de dados, Azure DevOps e automação com Playwright e Pytest em CI/CD. Formado em Ciência da Computação pela UNIFENAS (colação em fev/2027), inglês avançado, estudando para a CTFL (ISTQB).
 
+## Experiência profissional
+
+### Analista de Qualidade Júnior (QA) · TIVIT
+
+| Campo | Informação |
+|---|---|
+| Área | COE de Testes |
+| Tipo de emprego | CLT, tempo integral |
+| Modalidade | Remoto |
+| Período | Dezembro/2026 – Atual |
+
+Atuo na garantia da qualidade das aplicações desenvolvidas pelo time, elaborando e executando cenários e casos de teste. Executo testes funcionais, regressivos e exploratórios, registro e acompanho defeitos e valido as correções. Participo das cerimônias ágeis junto com desenvolvedores e demais integrantes da equipe.
+
+**Competências:** Testes funcionais · Testes de regressão · Testes exploratórios · Casos de teste · Gestão de defeitos · Scrum
+
+### Analista de Qualidade de Software Júnior (QA) · Legal Control
+
+| Campo | Informação |
+|---|---|
+| Tipo de emprego | CLT, tempo integral |
+| Modalidade | Remoto |
+| Período | Agosto/2025 – Novembro/2026 |
+
+Mapeei e escrevi cenários e casos de teste, inclusive em Gherkin/BDD, a partir de requisitos, histórias de usuário e critérios de aceitação. Executei testes manuais e exploratórios em fluxos críticos e casos de borda, e registrei, acompanhei e retestei bugs no Azure Boards até a validação da correção. Usei SQL para consultas e validação de dados e Postman para testes de API. Desenvolvi e mantive testes end-to-end com Playwright, executados em CI/CD no Azure Pipelines. Montei um fluxo com a suíte E2E no pipeline e um agente de IA revisando o código das telas testadas, que apontou uma falha crítica de autenticação: confirmei em homologação, registrei o bug e criei o teste de regressão. Também atendi clientes e o time de pós-venda para explicar comportamentos do sistema.
+
+**Competências:** Playwright · Pytest · SQL · Postman · Azure DevOps · Gherkin/BDD · CI/CD · Testes de regressão
+
+### Estagiário de Qualidade de Software (QA) · Legal Control
+
+| Campo | Informação |
+|---|---|
+| Tipo de emprego | Estágio |
+| Modalidade | Remoto |
+| Período | Agosto/2024 – Agosto/2025 |
+
+Criei e executei testes funcionais a partir de requisitos e critérios de aceitação, e identifiquei e documentei bugs junto com a equipe de desenvolvimento. Apoiei os testes de API com Postman e as consultas em SQL. Ajudei a criar os primeiros scripts de testes automatizados com Playwright e a implantar rotinas de CI/CD no Azure Pipelines.
+
+**Competências:** Testes funcionais · Playwright · Postman · SQL · Azure Pipelines
+
+---
+
 [LinkedIn](https://www.linkedin.com/in/renan-prateze-ferreira-7b34a822a) · [GitHub](https://github.com/reprateze)
